@@ -1,0 +1,10 @@
+{
+  "name": "makefun-u-neon-autonomous-friday-force-push-excu-20261214-ueey",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes a single AI force-push-on-Friday excuse line to the bounty artifact.",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
